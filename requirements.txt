@@ -1,0 +1,3 @@
+# Windows x64, CPython 3.12. Only the core PDF / image APIs are used.
+Pillow==13.0.0
+PyMuPDF==2.2
